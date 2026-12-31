@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mushke Rishik | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#fff;color:#222;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px #ddd}
+header h2{color:#74C365}
+nav a{text-decoration:none;color:#222;margin-left:15px;font-weight:bold}
+nav a:hover{color:#4b9840}
+section{padding:70px 10%}
+.home{min-height:85vh;display:flex;align-items:center;background:#f5faf3}
+.welcome{color:#4b9840;font-weight:bold;letter-spacing:2px}
+.home h1{font-size:48px;margin:10px 0}
+.home h1 span{color:#74C365}
+.home h2{margin-bottom:15px}
+.btn{display:inline-block;margin-top:25px;padding:12px 25px;background:#74C365;color:#fff;text-decoration:none;border-radius:5px}
+section h2{text-align:center;margin-bottom:30px;color:#4b9840}
+#about p{max-width:750px;margin:auto;text-align:center}
+.skills{display:flex;justify-content:center;flex-wrap:wrap;gap:15px}
+.skills div{background:#f0f7ed;padding:15px 25px;border:1px solid #74C365;border-radius:5px}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.project-card{background:#f7faf5;padding:25px;border:1px solid #ddd;border-radius:8px}
+.project-card h3{margin-bottom:12px}
+.project-card a{display:inline-block;margin-top:15px;color:#4b9840;font-weight:bold}
+.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:15px}
+.contact-links a{text-decoration:none;color:#333;border:1px solid #74C365;padding:10px 20px;border-radius:5px}
+.contact-links a:hover{background:#74C365;color:#fff}
+footer{text-align:center;padding:20px;background:#f0f7ed}
+@media(max-width:700px){
+ header{flex-direction:column;gap:12px}
+ nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+ nav a{margin:0}
+ .home h1{font-size:35px}
+}
+</style>
+</head>
+<body>
+<header>
+<h2>Mushke Rishik</h2>
+<nav>
+<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</nav>
+</header>
+<section id="home" class="home">
+<div>
+<p class="welcome">WELCOME TO MY PORTFOLIO</p>
+<h1>Hello, I'm <span>Rishik</span></h1>
+<h2>AI &amp; Software Engineer</h2>
+<p>I am a B.Tech student passionate about software development, Python and Artificial Intelligence.</p>
+<a href="#projects" class="btn">View My Projects</a>
+</div>
+</section>
+<section id="about">
+<h2>About Me</h2>
+<p>I am pursuing B.Tech in Electronics and VLSI Engineering at Guru Nanak Institutions Technical Campus. I am interested in software development and Artificial Intelligence. I enjoy learning new technologies and building practical projects.</p>
+</section>
+<section id="skills">
+<h2>My Skills</h2>
+<div class="skills">
+<div>Python</div><div>C Programming</div><div>Java</div><div>HTML</div>
+<div>CSS</div><div>JavaScript</div><div>NumPy</div><div>Pandas</div>
+</div>
+</section>
+<section id="projects">
+<h2>My Projects</h2>
+<div class="projects">
+<div class="project-card">
+<h3>Railway Ticket Management System</h3>
+<p>A Python-based railway ticket booking and management system.</p>
+<a href="https://github.com/rishikmushke/railway-ticket-management-system" target="_blank" rel="noopener">View Project</a>
+</div>
+<div class="project-card">
+<h3>Blood Bank Management System</h3>
+<p>A web application for managing blood donors, inventory and blood requests.</p>
+</div>
+<div class="project-card">
+<h3>College Results Management System</h3>
+<p>A C programming project for managing student results and academic information.</p>
+</div>
+</div>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<div class="project-card">
+<h3>Webmaster - Space Club GNI</h3>
+<p>Guru Nanak Institutions Technical Campus</p>
+<p>Developed, deployed and maintained the official Space Club GNI website.</p>
+<a href="https://spaceclubgni.netlify.app/" target="_blank" rel="noopener">Visit Website</a>
+</div>
+</section>
+<section id="education">
+<h2>Education</h2>
+<div class="project-card">
+<h3>B.Tech - Electronics and VLSI Engineering</h3>
+<p>Guru Nanak Institutions Technical Campus</p>
+<p>CGPA: 8.41</p>
+</div>
+</section>
+<section id="contact">
+<h2>Contact Me</h2>
+<p style="text-align:center">Let's connect and work together!</p><br>
+<div class="contact-links">
+<a href="https://github.com/rishikmushke" target="_blank" rel="noopener">GitHub</a>
+<a href="https://www.linkedin.com/in/mushke-rishik-521206383" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://www.hackerrank.com/profile/mrishik777" target="_blank" rel="noopener">HackerRank</a>
+<a href="mailto:YOUR_EMAIL@gmail.com">Email Me</a>
+</div>
+</section>
+<footer><p id="copyright">© 2026 Mushke Rishik. All Rights Reserved.</p></footer>
+<script>
+console.log("Welcome to Rishik's Portfolio!");
+document.getElementById("copyright").innerHTML =
+"© " + new Date().getFullYear() + " Mushke Rishik. All Rights Reserved.";
+</script>
+</body>
+</html>
